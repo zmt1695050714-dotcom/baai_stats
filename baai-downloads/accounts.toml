@@ -1,0 +1,3 @@
+# 两个平台分别配置，按账号名精确匹配。
+huggingface = ["BAAI", "FlagRelease", "CofeAI", "OmniGen2", "RoboCOIN", "RealPhysicalAI", "HumanCOIN"]
+modelscope = ["BAAI", "RoboCOIN", "HumanCOIN"]
